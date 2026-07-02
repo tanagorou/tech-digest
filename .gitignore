@@ -1,1 +1,3 @@
 .green*/
+__pycache__/
+*.pyc
