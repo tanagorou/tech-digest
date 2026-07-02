@@ -15,7 +15,7 @@ description: Use when researching the day's IT/tech news to build the candidate 
 
 ### 1. 時間窓と既出確認
 - 時間窓 = 実行時刻(JST)から遡って24時間。`state/covered.json` の最新 date が24時間より前なら、そこまで窓を広げる。**covered.json が存在しない初回実行では窓を48時間とする。**
-- covered.json の形式は次のとおり(更新はサイト組立スクリプトが配信確定後に行う。調査ステージは読むだけ):
+- covered.json の形式は次のとおり(更新はサイト組立スクリプト build_site.py がサイト組立時に行う。調査ステージは読むだけ):
 
 ```json
 { "covered": [ { "date": "2026-07-01", "url": "https://example.com/article", "title": "記事タイトル" } ] }
